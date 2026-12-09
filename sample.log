@@ -1,0 +1,11 @@
+INFO: Server started
+INFO: User logged in
+ERROR: Database connection failed
+WARNING: High memory usage
+ERROR: Database connection failed
+INFO: User logged out
+ERROR: Database connection failed
+ERROR: Server timeout
+ERROR: Server timeout
+ERROR: Server timeout
+INFO: Server restarted
